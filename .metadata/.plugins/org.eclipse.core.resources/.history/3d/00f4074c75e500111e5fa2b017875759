@@ -1,0 +1,5 @@
+package in.myjava.beans;
+
+public class Programmer {
+
+}

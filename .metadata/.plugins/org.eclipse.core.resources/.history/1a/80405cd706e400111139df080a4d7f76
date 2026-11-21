@@ -1,0 +1,17 @@
+package in.myjava.main;
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+import in.myjava.beans.Student;
+
+public class UseStudent {
+
+	public static void main(String[] args) {
+		ApplicationContext container  = new ClassPathXmlApplicationContext("in/myjava/resorces/beanconf.xml");
+		
+		Student s = (Student) container.getBean("sdobj1");
+		System.out.println( "roll="+s.getRoll()  );
+		System.out.println("name="+s.getName());
+		System.out.println("percentage="+s.getPer() );
+	}
+}
